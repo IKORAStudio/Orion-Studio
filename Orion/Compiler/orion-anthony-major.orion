@@ -1,0 +1,15 @@
+module Main
+
+use Orion::Console
+
+func greet(name: str) -> {
+    return "Salve, " + name
+}
+
+entry main() {
+    let msg = greet("Cosmos")
+    Console::println(msg)
+}
+
+// let -> deklarasi membuat variabel (string)
+// + -> string concat

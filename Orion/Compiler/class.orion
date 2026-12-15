@@ -1,0 +1,24 @@
+class Vector3 {
+    x: float
+    y: float
+    z: float
+
+    func new(x: float, y: float, z: float) -> Vector3 {
+        return Vector3 { x: x, y: y, z: z }
+    }
+
+    func length(self) -> float {
+        return sqrt(self.x * self.x + self.y * self.y + self.z * self.z)
+    }
+
+    func normalize(self) -> Vector3 {
+        let len = self.length()
+        return Vector3 { x: self.x / len, y: self.y / len, z: self.z / len }
+    }
+}
+
+entry main() {
+    let v = Vector3::new(3.0, 4.0, 0.0)
+    Console::println(v.length())        // 5.0
+    Console::println(v.normalize())
+}

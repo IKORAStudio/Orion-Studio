@@ -1,0 +1,147 @@
+(* --- Alphabet & Basic Characters --- *)
+Letter             = "A" | "B" | ... | "Z" | "a" | "b" | ... | "z" | "_" ;
+Digit              = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+Character          = Letter | Digit | Symbol | Space ;
+Symbol             = "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "(" | ")"
+                   | "-" | "+" | "=" | "{" | "}" | "[" | "]" | ":" | ";" | "<"
+                   | ">" | "," | "." | "?" | "/" | "|" | "\\" | "'" ;
+Space              = " " | "\t" | "\r" | "\n" ;
+
+(* --- Identifiers & Literals --- *)
+Identifier         = Letter , { Letter | Digit } ;
+IntegerLiteral     = Digit , { Digit } ;
+FloatLiteral       = Digit , { Digit } , "." , Digit , { Digit } ;
+StringLiteral      = '"' , { Character - '"' } , '"' ;
+BooleanLiteral     = "true" | "false" ;
+
+(* --- Keywords --- *)
+Keyword            = "module" | "use" | "entry" | "func" | "struct" | "let"
+                   | "const" | "ref" | "if" | "else" | "for" | "return"
+                   | "break" | "continue" | "int" | "float" | "str" | "void" ;
+
+(* --- Operators & Delimiters --- *)
+Arrow              = "->" ;
+ScopeRes           = "::" ;
+OpAssign           = "=" ;
+OpEq               = "==" ;
+OpNeq              = "!=" ;
+OpLt               = "<" ;
+OpLte              = "<=" ;
+OpGt               = ">" ;
+OpGte              = ">=" ;
+OpAdd              = "+" ;
+OpSub              = "-" ;
+OpMul              = "*" ;
+OpDiv              = "/" ;
+OpMod              = "%" ;
+
+(* --- Program Structure & Directives --- *)
+Program            = ModuleDecl , { UseStmt } , { GlobalDecl } , EntryPoint ;
+
+ModuleDecl         = "module" , Identifier ;
+
+UseStmt            = "use" , NamespacePath ;
+
+NamespacePath      = Identifier , { ScopeRes , Identifier } ;
+
+EntryPoint         = "entry" , "main" , "(" , ")" , Block ;
+
+GlobalDecl         = StructDecl | FunctionDecl ;
+
+(*--- Type System & Structs ---*)
+Type               = PrimitiveType | CustomType ;
+
+PrimitiveType      = "int" | "float" | "str" | "void" ;
+
+CustomType         = Identifier ;
+
+StructDecl         = "struct" , Identifier , Arrow , "{" , { FieldDecl } , "}" ;
+
+FieldDecl          = Type , Identifier ;
+
+(*--- Declaraations & Statements ---*)
+Block              = "{" , { Statement } , "}" ;
+
+Statement          = VarDecl
+                   | ConstDecl
+                   | Assignment
+                   | IfStmt
+                   | ForStmt
+                   | ReturnStmt
+                   | BreakStmt
+                   | ContinueStmt
+                   | ExprStatement ;
+
+VarDecl            = "let" , Identifier , [ ArraySpec ] , "=" , Expression ;
+
+ConstDecl          = "const" , Identifier , "=" , Expression ;
+
+ArraySpec          = "[" , IntegerLiteral , "]" ;
+
+Assignment         = LValue , OpAssign , Expression ;
+
+LValue             = Identifier , { "." , Identifier | "[" , Expression , "]" } ;
+
+ReturnStmt         = "return" , [ "(" , Expression , ")" | Expression ] ;
+
+BreakStmt          = "break" ;
+
+ContinueStmt       = "continue" ;
+
+ExprStatement      = Expression ;
+
+(*--- Control Flow Structures ---*)
+IfStmt             = "if" , "(" , Expression , ")" , [ Arrow ] , Block
+                   , { "else" , "if" , "(" , Expression , ")" , [ Arrow ] , Block }
+                   , [ "else" , [ Arrow ] , Block ] ;
+
+ForStmt            = "for" , "(" , [ ForInit ] , ";" , [ Expression ] , ";" , [ Assignment ] , ")" , [ Arrow ] , Block ;
+
+ForInit            = VarDecl | Assignment ;
+
+(*--- Functions & Lambdas ---*)
+FunctionDecl       = "func" , Identifier , "(" , [ ParamList ] , ")" , Arrow , Type , Arrow , Block ;
+
+ParamList          = Param , { "," , Param } ;
+
+Param              = [ "ref" ] , Type , Identifier ;
+
+LambdaExpr         = "(" , [ LambdaParamList ] , ")" , Arrow , Block ;
+
+LambdaParamList    = Identifier , { "," , Identifier } ;
+
+(*--- Expressions & Precedence Hierarchy ---*)
+Expression         = LambdaExpr | LogicalOrExpr ;
+
+LogicalOrExpr      = LogicalAndExpr , { "||" , LogicalAndExpr } ;
+
+LogicalAndExpr     = EqualityExpr , { "&&" , EqualityExpr } ;
+
+EqualityExpr       = RelationalExpr , { ( OpEq | OpNeq ) , RelationalExpr } ;
+
+RelationalExpr     = AdditiveExpr , { ( OpLt | OpLte | OpGt | OpGte ) , AdditiveExpr } ;
+
+AdditiveExpr       = MultiplicativeExpr , { ( OpAdd | OpSub ) , MultiplicativeExpr } ;
+
+MultiplicativeExpr = UnaryExpr , { ( OpMul | OpDiv | OpMod ) , UnaryExpr } ;
+
+UnaryExpr          = [ "-" | "!" ] , PrimaryExpr ;
+
+PrimaryExpr        = Literal
+                   | StructInit
+                   | ArrayInit
+                   | CallOrAccess
+                   | "(" , Expression , ")" ;
+
+Literal            = IntegerLiteral | FloatLiteral | StringLiteral | BooleanLiteral ;
+
+StructInit         = Identifier , "{" , [ ArgList ] , "}" ;
+
+ArrayInit          = PrimitiveType , "{" , [ ArgList ] , "}" ;
+
+CallOrAccess       = NamespacePath , [ "(" , [ ArgList ] , ")" ] , { Accessor } ;
+
+Accessor           = "." , Identifier
+                   | "[" , Expression , "]" ;
+
+ArgList            = Expression , { [ "," ] , Expression } ;

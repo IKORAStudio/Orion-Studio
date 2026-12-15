@@ -1,0 +1,35 @@
+module Main
+use Console::Orion
+use Console::String
+
+func Profil() -> class {
+public:
+	str nama;
+	int umur;
+	str jabatan;
+	
+	func intro() -> void {
+		Console::println("Nama saya " + nama + ", umur saya " + umur + " tahun. Jabatan saya adalah " + jabatan + ".");
+	}
+};
+
+entry main() {
+	const let userBener = "admin";
+	const let passBener "kode123";
+
+	let inputUser = ?("Masukkan username anda: ");
+	let inputPass = ?("Masukkan password anda: ");
+
+	if (inputUser == userBener && inputPass == passBener) {
+		openClass::Profil as profil1 -> io {
+			nama = ?("Masukkan nama anda: ");
+			umur = ?("Masukkan umur anda: ");
+			jabatan = ?("Masukkan jabatan anda: ");
+		};
+
+		Console::println("=== BIODATA PROFIL USER ===");
+		profil1.intro();
+	} else {
+		Console::println("Maaf, sintaks tidak dikenal.");
+	}
+}

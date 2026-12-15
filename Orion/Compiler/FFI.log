@@ -1,0 +1,9 @@
+module Main
+
+use Orion::Console
+use Foreign::Cpp("vector_math.cpp") as VecMath
+
+entry main() {
+    let v = VecMath::normalize([3.0, 4.0, 0.0])
+    Console::println(v)
+}

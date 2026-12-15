@@ -1,0 +1,15 @@
+module Main
+use Console::Orion
+
+func Siswa() -> class {
+    str nama;
+    int umur;
+    char kelas;
+    func intro() -> void {
+        Console::println("Nama saya " + nama + ", umur " + umur + " tahun, dari kelas IX-" + kelas);
+    }
+};
+
+entry main() {
+    const 
+}

@@ -1,0 +1,21 @@
+module Main
+use Console::Orion
+use Console::String
+
+func Siswa() -> class {
+    str nama;
+    int umur;
+    char kelas;
+};
+
+entry main() {
+    Console::println("=== Biodata Siswa ===");
+    openClass::Siswa as siswa1;
+    siswa1.nama = "Fitra";
+    siswa1.umur = 17;
+    siswa1.kelas = 'A';
+
+    Console::println("Nama: " + siswa1.nama);
+    Console::println("Umur: " + siswa1.umur);
+    Console::println("Kelas: XI-" + siswa1.kelas);
+}

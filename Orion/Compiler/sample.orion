@@ -1,0 +1,19 @@
+module Main
+use Console::Orion
+
+func Siswa() -> class {
+    str nama;
+    int umur;
+    char kelas;
+    func intro() -> void {
+        Console::println("Nama: " + nama + ", umur: " + umur + ", kelas: " + kelas);
+    }
+};
+
+entry main() {
+    openClass::Siswa as siswa1;
+    siswa1.nama = "Fitra";
+    siswa1.umur = 17;
+    siswa1.kelas = 'A';
+    siswa1.intro();
+}

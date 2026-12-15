@@ -1,0 +1,53 @@
+## Yang belum didukung di milestone ini
+
+- Penggabungan string dengan operator `+`.
+- Deklarasi variabel lokal bertipe eksplisit seperti `str nama;` atau `char huruf;` (jalur yang didukung saat ini adalah inferensi melalui `let`, misalnya `let nama = "OrionOS";`).
+- Unicode multi-byte sebagai satu nilai `char`.
+- Metode di dalam class, constructor, serta aturan akses lanjutan.
+
+## Konsep I/O yang ingin ditambahkan kedalam update baru
+_(Saat ini Orion belum menambahkan fitur I/O dan metode di dalam class, seperti Void. Saat ini baru mendukung fitur Class.)_
+_(Orion sempat punya desain I/O sebelumnya, tapi desain tersebut sudah tidak digunakan kembali -- bahkan tidak pernah diimplementasikan kedalam kode utama Orion. Oleh karena itu, diciptakannya desain I/O baru Orion guna memberikan ciri khas Bahasa Orion, dan tidak terlalu meniru gaya C++)_
+
+## High Priority update
+### Class & Field System
+1. Field Initialization: Mendukung pemberian nilai awal ketika field dideklarasikan
+2. Field validation: Compiler mendeteksi field yang tidak ditemukan ketika diakses.
+3. Duplicate Field Detection: Menecegah deklarasi field dengan nama yang sama dalam satu class.
+4. Field scope: Menentukan bagaimana field dapat diakses dari dalam maupun luar class.
+5. Object field isolation: Memastikan setiap instance class memiliki nilai field masing-masing.
+6. Unitialized field handling: Menentukan perilaku field yang belum mendapatkan nilai.
+
+### Variable & Data Type System (Menyarankan)
+1. Variable scope resolution: Menentukan prioritas pencarian variabel lokal dan global
+2. Type compatibility: Menentukan tipe data yang boleh digunakan dalam operasi tertentu
+3. Explicit type convertion: Mendukung konversi tipe secara eksplisit
+4. Constant Variables: Mendukung variabel yang nilainya tidak dapat diubah setelah inisialisasi
+5. Expression type resolution: Compiler dapat menentukan tipe hasil suatu ekspresi
+
+contoh:
+let angka = 10;
+let hasil = angka + 5;
+
+compiler perlu mengetahui bahwa hasil ekspresi tersebut bertipe int, bukan sekedar menyimpan hasilnya
+
+### String & Character System
+1. String Concatenation: Dirasa sudah pernah ditambahkan fitur ini, jadi tidak perlu ditambahkan kembali -- jika saya salah.
+2. String length: Mendapatkan panjang string
+3. String comparison: Membandingkan dua string
+4. Character Validation: Memastikan literal char berisi tepat satu karakter sesuai defiinisi tipe Orion
+5. Unicode Character Support: mendukung karakter unicode multi-byte sebagai satu nilai karakter
+6. String escape validation: memvalidasi escape sequence yang digunakan
+
+### Compiler Diagnostics (Disarankan)
+- Syntax Error Detection (Sudah pernah ditambahkan)
+- Undefined Field Detection
+- Type mismatch reporting
+- Duplicate declaration warning
+- Line & Column Error Tracking
+- Invalid Escape Sequence Detection
+
+
+## NOTE: Beberapa fitur mungkin telah ada, anda bisa lewat apabila di kode yang saya lampirkan memang sudah ada.
+_Another note, just in case: Apabila memang ada fitur yang sudah ada, anda bisa lewat saja dan lanjut kerjakan pengembangan fitur yang belum ada berdasarkan file kode yang saya lampirkan._
+

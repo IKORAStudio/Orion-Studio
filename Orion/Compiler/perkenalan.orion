@@ -1,0 +1,12 @@
+module Main
+use Console::Orion
+use Console::String
+
+func Akun() -> class {
+	str username;
+	str email;
+};
+
+entry main() {
+	Console::println("=== Profil Siswa ===");
+}

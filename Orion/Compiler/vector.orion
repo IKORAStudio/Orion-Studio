@@ -1,0 +1,14 @@
+module Main
+use Orion::Vector
+
+entry main() {
+    let nums: [int] = [1, 2, 3, 4];           // fixed-style array literal
+    let dynamic: Vector<int> = Vector::new();
+
+    dynamic.push(10);
+    dynamic.push(20);
+    dynamic.push(30);
+
+    Console::println(dynamic[1]);              // 20
+    Console::println(dynamic.len());           // 3
+}

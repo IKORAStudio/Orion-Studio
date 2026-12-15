@@ -1,0 +1,25 @@
+entry main() {
+    // range-based
+    for i in 0..5 {
+        Console::println(i)
+    }
+
+    // iterate a collection
+    let names = ["Cosmos", "Nova", "Lux"]
+    for name in names {
+        Console::println("Salve, " + name)
+    }
+
+    // condition loop
+    let mut count = 0
+    while count < 3 {
+        Console::println(count)
+        count += 1
+    }
+
+    // infinite + explicit break, for when a condition doesn't fit a while
+    loop {
+        if count >= 5 { break }
+        count += 1
+    }
+}
