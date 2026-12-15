@@ -1,0 +1,8 @@
+module Main
+use Console::Orion
+
+entry main() {
+    let x = 10;
+    Console::println(x + 5);
+    Console::println(x * 2 - 3);
+}

@@ -1,0 +1,9 @@
+module Main
+use Console::Orion
+
+entry main() {
+    let c = 'Z';
+    Console::println(c);
+    Console::println('\n');
+    Console::println('x');
+}

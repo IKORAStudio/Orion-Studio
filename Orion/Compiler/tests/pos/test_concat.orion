@@ -1,0 +1,13 @@
+module Main
+use Console::Orion
+
+entry main() {
+    let a = "Orion";
+    let b = "OS";
+    let n = 42;
+    Console::println(a + b);
+    Console::println("Versi " + n);
+    Console::println("Huruf " + 'O');
+    Console::println("Kelas: XI-" + 'A' + " umur " + n + "!");
+    Console::println(1 + 2 * 3);
+}
