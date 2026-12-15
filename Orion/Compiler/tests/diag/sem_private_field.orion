@@ -1,0 +1,10 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+private:
+    int rahasia;
+};
+entry main() {
+    openClass::Profil as p;
+    p.rahasia = 1;
+}

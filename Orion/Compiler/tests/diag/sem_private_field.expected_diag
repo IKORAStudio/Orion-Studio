@@ -1,0 +1,3 @@
+Error: Field 'rahasia' di class 'Profil' bersifat private
+Class: Profil
+Location: @FILE@:9:7

@@ -1,0 +1,2 @@
+Error: Tipe nilai tidak cocok untuk variabel 'x' (tipe variabel: int, tipe nilai: bool)
+Location: @FILE@:5:9

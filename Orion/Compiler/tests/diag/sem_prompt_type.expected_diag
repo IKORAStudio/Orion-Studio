@@ -1,0 +1,2 @@
+Error: Prompt input harus bertipe str, bukan int
+Location: @FILE@:5:15

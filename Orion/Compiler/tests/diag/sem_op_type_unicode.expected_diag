@@ -1,0 +1,2 @@
+Error: Operator '-' tidak mendukung operand bertipe str dan int
+Location: @FILE@:4:18

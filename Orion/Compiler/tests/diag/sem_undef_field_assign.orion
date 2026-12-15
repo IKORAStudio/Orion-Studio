@@ -1,0 +1,14 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    str nama = "x";
+    int umur = 1;
+    func intro() -> void {
+        Console::println(nama);
+    };
+};
+entry main() {
+    openClass::Profil as p;
+    p.alamat = "Jakarta";
+}

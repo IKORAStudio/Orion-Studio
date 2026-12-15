@@ -1,0 +1,2 @@
+Error: Tipe nilai awal variabel 'x' tidak cocok (dideklarasikan int, nilai bertipe str)
+Location: @FILE@:4:13
