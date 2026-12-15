@@ -1,0 +1,7 @@
+module Main
+use Console::Orion
+use Console::IO
+entry main() {
+    int umur = ?("Masukkan umur: ");
+    Console::println("Umur: " + umur);
+}

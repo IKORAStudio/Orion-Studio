@@ -1,0 +1,26 @@
+module Main
+use Console::Orion
+use Console::String
+
+func Profil() -> class {
+public:
+    str nama;
+    int umur;
+    char kelas;
+
+    func intro() -> void {
+        Console::println(
+            "Halo, nama saya " + nama +
+            ", saya berumur " + umur +
+            " tahun. Saya dari kelas " + kelas + "."
+        );
+    };
+};
+
+entry main() {
+    openClass::Profil as profil1;
+    profil1.nama = "Fitra";
+    profil1.umur = 17;
+    profil1.kelas = 'A';
+    profil1.intro();
+}

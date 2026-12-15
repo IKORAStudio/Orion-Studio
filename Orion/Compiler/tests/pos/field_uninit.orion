@@ -1,0 +1,14 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    str nama;
+    int umur;
+};
+
+entry main() {
+    openClass::Profil as p;
+    Console::println(p.nama);
+    Console::println(p.umur);
+    Console::println("[" + p.nama + "]");
+}

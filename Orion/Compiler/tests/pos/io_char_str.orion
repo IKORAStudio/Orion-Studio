@@ -1,0 +1,9 @@
+module Main
+use Console::Orion
+use Console::IO
+entry main() {
+    str nama = ?("Nama: ");
+    char kelas = ?("Kelas: ");
+    const char k2 = ?("K2: ");
+    Console::println(nama + " " + kelas + k2);
+}

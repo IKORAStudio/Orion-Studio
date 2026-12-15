@@ -1,0 +1,25 @@
+module Main
+use Console::Orion
+func Hitung() -> class {
+public:
+    int total = 0;
+    func tambah(int n) -> void {
+        total = total + n;
+        Console::println(total);
+    }
+    func sapa(str s, char c) -> void {
+        Console::println(s + c);
+    }
+    func kosong() -> void {
+    };
+};
+
+entry main() {
+    openClass::Hitung as h;
+    h.tambah(5);
+    h.tambah(3 * 2);
+    h.sapa("Hai", '!');
+    h.kosong();
+    let k = 4;
+    h.tambah(k);
+}

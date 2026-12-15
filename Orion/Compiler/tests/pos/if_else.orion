@@ -1,0 +1,27 @@
+module Main
+use Console::Orion
+entry main() {
+    let x = 7;
+    if (x > 5 && x < 10) -> {
+        let y = 1;
+        Console::println("tengah");
+    } else {
+        Console::println("lain");
+    }
+    if (x == 3) -> {
+        Console::println("tiga");
+    } else if (x == 7) -> {
+        Console::println("tujuh");
+    } else -> {
+        Console::println("lain");
+    }
+    if (!(x < 5)) {
+        Console::println("bukan kecil");
+    }
+    if (x != 7 || x >= 7) {
+        Console::println("atau");
+    }
+    if (x) {
+        Console::println("int bukan nol");
+    }
+}

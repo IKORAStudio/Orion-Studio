@@ -1,0 +1,34 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    str nama = "Fitra";
+};
+
+entry main() {
+    let a = "Hello ";
+    let b = "Orion";
+    Console::println(a == "Hello ");
+    Console::println(a == b);
+    Console::println(a != b);
+    Console::println("abc" < "abd");
+    Console::println("b" > "abc");
+    Console::println("abc" <= "abc");
+    Console::println("abc" >= "abd");
+    Console::println("" == "");
+    Console::println("abc" == "abcd");
+    Console::println("é" > "z");
+    let c = "Hel" + "lo ";
+    Console::println(c == a);
+    openClass::Profil as p;
+    if (p.nama == "Fitra") -> {
+        Console::println("sama");
+    } else {
+        Console::println("beda");
+    }
+    if (p.nama != "Fitra" || a == b) {
+        Console::println("salah");
+    } else if (p.nama == "Fitra" && a != b) {
+        Console::println("benar");
+    }
+}

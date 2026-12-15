@@ -1,0 +1,19 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    str nama = "Default";
+    int umur;
+};
+
+entry main() {
+    openClass::Profil as profil1;
+    openClass::Profil as profil2;
+    profil1.nama = "Fitra";
+    profil1.umur = 17;
+    profil2.nama = "Orion";
+    Console::println(profil1.nama);
+    Console::println(profil2.nama);
+    Console::println(profil1.umur);
+    Console::println(profil2.umur);
+}

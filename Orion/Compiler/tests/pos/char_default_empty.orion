@@ -1,0 +1,13 @@
+module Main
+use Console::Orion
+func K() -> class {
+public:
+    char c;
+    str s;
+};
+entry main() {
+    openClass::K as k;
+    Console::println("[" + k.c + k.s + "]");
+    Console::println(to_int(k.c));
+    Console::println(len(k.s));
+}

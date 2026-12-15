@@ -1,0 +1,8 @@
+module Main
+use Console::Orion
+use Console::IO
+entry main() {
+    char c = ?("Huruf: ");
+    Console::println("Dapat: " + c);
+    Console::println(to_int(c));
+}

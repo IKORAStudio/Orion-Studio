@@ -1,0 +1,11 @@
+module Main
+use Console::Orion
+entry main() {
+    const let a = "admin";
+    const b = 10;
+    Console::println(a);
+    Console::println(b + 5);
+    let x = 1;
+    x = x + 2;
+    Console::println(x);
+}

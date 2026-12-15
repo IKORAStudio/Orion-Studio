@@ -1,0 +1,26 @@
+module Main
+use Console::Orion
+use Console::IO
+func Profil() -> class {
+public:
+    str nama = "kosong";
+    int umur;
+    char kelas;
+
+    func isi() -> void {
+        nama = ?("Nama (method): ");
+        umur = ?("Umur (method): ");
+    }
+    func tampil() -> void {
+        Console::println(nama + "," + umur + "," + kelas);
+    };
+};
+
+entry main() {
+    let prompt = "Kelas: ";
+    openClass::Profil as p;
+    p.isi();
+    p.kelas = ?(prompt);
+    p.tampil();
+    Console::println(p.umur + 1);
+}

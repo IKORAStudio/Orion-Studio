@@ -1,0 +1,13 @@
+module Main
+use Console::Orion
+use Console::IO
+entry main() {
+    int a = ?("a: ");
+    int b = ?("b: ");
+    int c = ?("c: ");
+    int d = ?("d: ");
+    Console::println(a);
+    Console::println(b);
+    Console::println(c);
+    Console::println(d + 1);
+}

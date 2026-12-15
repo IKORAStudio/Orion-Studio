@@ -1,0 +1,30 @@
+module Main
+use Console::Orion
+func Tanda() -> class {
+public:
+    char simbol = '→';
+    str nama = "Anak panah";
+};
+
+entry main() {
+    let s = "héllo wörld";
+    Console::println(len(s));
+    Console::println(len(""));
+    Console::println(len("😀" + "a"));
+    char c = 'é';
+    Console::println(c);
+    Console::println("[" + c + "]");
+    Console::println(to_int(c));
+    Console::println(to_int('€'));
+    Console::println(to_int('😀'));
+    Console::println(to_int('A'));
+    Console::println(c == 'é');
+    Console::println('a' < 'é');
+    Console::println(to_str(c) + to_str(65));
+    openClass::Tanda as t;
+    Console::println(t.simbol + " " + t.nama);
+    t.simbol = '✓';
+    Console::println(t.simbol);
+    Console::println(len(t.nama + t.simbol));
+    Console::println(len("tab\there"));
+}

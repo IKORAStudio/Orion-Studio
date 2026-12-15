@@ -1,0 +1,20 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    int umur;
+};
+
+entry main() {
+    let x = 1;
+    if (x == 1) -> {
+        let x = 2;
+        Console::println(x);
+        openClass::Profil as p;
+        p.umur = 5;
+        Console::println(p.umur);
+    }
+    Console::println(x);
+    let p = 9;
+    Console::println(p);
+}

@@ -1,0 +1,16 @@
+module Main
+use Console::Orion
+entry main() {
+    let angka = 10;
+    let hasil = angka + 5;
+    hasil = hasil * 2;
+    Console::println(hasil);
+    let ok = hasil > 20;
+    Console::println(ok);
+    Console::println("v" + hasil);
+    Console::println(2 + 3 * 4);
+    Console::println((2 + 3) * 4);
+    Console::println(10 - 4 - 3);
+    Console::println(8 / 2 / 2);
+    Console::println(-3 + 5);
+}

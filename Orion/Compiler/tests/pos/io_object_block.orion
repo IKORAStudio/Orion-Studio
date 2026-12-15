@@ -1,0 +1,31 @@
+module Main
+use Console::Orion
+use Console::IO
+func Profil() -> class {
+public:
+    str nama = "-";
+    int umur = 1;
+    char kelas = '?';
+
+    func intro() -> void {
+        Console::println("Halo, nama saya " + nama + ", saya berumur " + umur + " tahun. Saya dari kelas " + kelas + ".");
+    };
+};
+
+entry main() {
+    openClass::Profil as profil1 -> io {
+        nama = ?("Masukkan nama profil: ");
+        umur = ?("Masukkan umur profil: ");
+        kelas = ?("Masukkan kelas profil: ");
+    };
+    openClass::Profil as profil2 -> io {
+        nama = "Statis";
+        kelas = 'B';
+    };
+    openClass::Profil as profil3;
+
+    Console::println("=== BIODATA PROFIL ===");
+    profil1.intro();
+    profil2.intro();
+    profil3.intro();
+}

@@ -1,0 +1,20 @@
+module Main
+use Console::Orion
+use Console::IO
+func Hitung() -> class {
+public:
+    int total = 0;
+    func tambah(int n) -> void {
+        total = total + n;
+        Console::println(total);
+    };
+};
+
+entry main() {
+    openClass::Hitung as h;
+    let ya = 1;
+    if (ya == 1) -> {
+        h.tambah(?("Tambah: "));
+        h.tambah(?("Tambah lagi: "));
+    }
+}

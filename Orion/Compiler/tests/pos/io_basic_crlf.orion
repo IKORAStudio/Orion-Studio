@@ -1,0 +1,8 @@
+module Main
+use Console::Orion
+use Console::IO
+entry main() {
+    let inputUser = ?("Masukkan username: ");
+    let inputPass = ?("Masukkan password: ");
+    Console::println(inputUser + "/" + inputPass);
+}

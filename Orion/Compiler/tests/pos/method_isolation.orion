@@ -1,0 +1,40 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    str nama = "Anon";
+    int umur = 10;
+
+    func ulangTahun() -> void {
+        umur = umur + 1;
+        Console::println(nama + " kini " + umur);
+    }
+    func intro() -> void {
+        Console::println("Aku " + nama);
+    };
+};
+
+func Robot() -> class {
+public:
+    int id = 1;
+    func intro() -> void {
+        Console::println("Robot " + id);
+    };
+};
+
+entry main() {
+    openClass::Profil as a;
+    openClass::Profil as b;
+    openClass::Robot as r;
+    a.nama = "Fitra";
+    b.nama = "Orion";
+    b.umur = 20;
+    a.ulangTahun();
+    b.ulangTahun();
+    a.ulangTahun();
+    a.intro();
+    b.intro();
+    r.intro();
+    Console::println(a.umur);
+    Console::println(b.umur);
+}

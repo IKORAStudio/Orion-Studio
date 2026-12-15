@@ -1,0 +1,10 @@
+module Main
+use Console::Orion
+entry main() {
+    let s = to_str(42);
+    Console::println(s + "!");
+    let n = to_int("17");
+    Console::println(n + 1);
+    Console::println(to_int('A'));
+    Console::println(to_str('Z') + to_str(7));
+}

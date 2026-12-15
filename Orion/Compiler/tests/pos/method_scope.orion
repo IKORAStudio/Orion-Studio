@@ -1,0 +1,27 @@
+module Main
+use Console::Orion
+func Akun() -> class {
+private:
+    int saldo = 100;
+public:
+    int umur = 17;
+    func cek() -> void {
+        let umur = 99;
+        Console::println(umur);
+        Console::println(saldo);
+        if (saldo >= 100) -> {
+            let saldo = 1;
+            Console::println(saldo);
+        } else {
+            Console::println("kurang");
+        }
+        saldo = saldo - 30;
+        Console::println(saldo);
+    };
+};
+
+entry main() {
+    openClass::Akun as a;
+    a.cek();
+    Console::println(a.umur);
+}

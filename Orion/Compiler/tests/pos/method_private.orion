@@ -1,0 +1,18 @@
+module Main
+use Console::Orion
+func Brankas() -> class {
+private:
+    int kode = 1234;
+    func rahasia() -> void {
+        Console::println("rahasia " + kode);
+    };
+public:
+    func buka() -> void {
+        Console::println("dibuka");
+    };
+};
+
+entry main() {
+    openClass::Brankas as b;
+    b.buka();
+}
