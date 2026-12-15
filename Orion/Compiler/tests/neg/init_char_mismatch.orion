@@ -1,0 +1,9 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    char k = "A";
+};
+entry main() {
+    Console::println("x");
+}

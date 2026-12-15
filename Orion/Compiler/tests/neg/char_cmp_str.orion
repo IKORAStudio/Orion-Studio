@@ -1,0 +1,7 @@
+module Main
+use Console::Orion
+entry main() {
+    if ('a' == "a") {
+        Console::println("x");
+    }
+}

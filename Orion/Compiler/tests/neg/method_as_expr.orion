@@ -1,0 +1,14 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    int umur;
+    func intro() -> void {
+        Console::println(umur);
+    };
+};
+
+entry main() {
+    openClass::Profil as p;
+    let x = p.intro();
+}

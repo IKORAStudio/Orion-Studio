@@ -1,0 +1,12 @@
+module Main
+use Console::Orion
+use Console::IO
+func Profil() -> class {
+private:
+    str nama;
+};
+entry main() {
+    openClass::Profil as p -> io {
+        nama = ?("x");
+    };
+}

@@ -1,0 +1,13 @@
+module Main
+use Console::Orion
+use Console::IO
+func Hitung() -> class {
+public:
+    func f(int n) -> void {
+        Console::println(n);
+    };
+};
+entry main() {
+    openClass::Hitung as h;
+    h.f("x");
+}
