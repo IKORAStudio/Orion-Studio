@@ -1,0 +1,7 @@
+module Main
+use Console::Orion
+use Console::IO
+entry main() {
+    let a = ?("A: ");
+    Console::println(a);
+}
