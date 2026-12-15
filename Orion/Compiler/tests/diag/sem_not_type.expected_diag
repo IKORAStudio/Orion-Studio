@@ -1,0 +1,2 @@
+Error: Operator '!' hanya untuk bool, bukan int
+Location: @FILE@:4:9

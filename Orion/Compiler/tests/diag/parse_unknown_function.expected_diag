@@ -1,0 +1,2 @@
+Error: Fungsi 'foo' belum didukung (fungsi bawaan yang tersedia: to_int, to_str, len)
+Location: @FILE@:4:13

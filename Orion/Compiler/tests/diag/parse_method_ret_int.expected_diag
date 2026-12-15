@@ -1,0 +1,3 @@
+Error: Method 'f' mengembalikan 'int': saat ini hanya tipe 'void' yang didukung
+Class: Profil
+Location: @FILE@:5:17

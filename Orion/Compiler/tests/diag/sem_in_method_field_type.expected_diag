@@ -1,0 +1,3 @@
+Error: Tipe nilai tidak cocok untuk field 'umur' (tipe yang diharapkan: int)
+Class: Profil
+Location: @FILE@:7:16

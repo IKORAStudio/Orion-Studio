@@ -1,0 +1,2 @@
+Error: Variabel 'a' bersifat const dan tidak dapat diubah setelah inisialisasi
+Location: @FILE@:5:5

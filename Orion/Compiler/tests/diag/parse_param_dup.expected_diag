@@ -1,0 +1,3 @@
+Error: Parameter 'a' sudah dideklarasikan di scope ini
+Class: Profil
+Location: @FILE@:5:23

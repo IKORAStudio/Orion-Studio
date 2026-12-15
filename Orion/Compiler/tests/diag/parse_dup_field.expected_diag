@@ -1,0 +1,3 @@
+Error: Field 'nama' sudah dideklarasikan di class 'Profil'
+Class: Profil
+Location: @FILE@:6:9

@@ -1,0 +1,2 @@
+Error: Kondisi harus bertipe bool atau int, bukan str
+Location: @FILE@:4:9

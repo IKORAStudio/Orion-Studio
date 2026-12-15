@@ -1,0 +1,3 @@
+Error: Nilai awal field 'umur' di class 'Profil' harus literal int
+Class: Profil
+Location: @FILE@:5:16

@@ -1,0 +1,5 @@
+module Main
+use Console::Orion
+entry main() {
+    Foo::bar(1);
+}

@@ -1,0 +1,9 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    int umur = "tujuh";
+};
+entry main() {
+    Console::println("x");
+}

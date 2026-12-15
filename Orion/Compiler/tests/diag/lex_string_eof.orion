@@ -1,0 +1,4 @@
+module Main
+use Console::Orion
+entry main() {
+    let s = "abc

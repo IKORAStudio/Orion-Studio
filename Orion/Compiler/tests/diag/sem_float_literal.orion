@@ -1,0 +1,5 @@
+module Main
+use Console::Orion
+entry main() {
+    let f = 1.5;
+}

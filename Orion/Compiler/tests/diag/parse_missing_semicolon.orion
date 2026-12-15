@@ -1,0 +1,6 @@
+module Main
+use Console::Orion
+entry main() {
+    let x = 5
+    let y = 6;
+}

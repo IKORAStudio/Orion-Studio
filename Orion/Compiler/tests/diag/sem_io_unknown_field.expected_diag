@@ -1,0 +1,3 @@
+Error: Field 'alamat' tidak ditemukan di class 'Profil' (objek 'p')
+Class: Profil
+Location: @FILE@:10:9

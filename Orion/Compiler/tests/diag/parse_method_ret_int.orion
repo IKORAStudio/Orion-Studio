@@ -1,0 +1,11 @@
+module Main
+use Console::Orion
+func Profil() -> class {
+public:
+    func f() -> int {
+        Console::println(1);
+    };
+};
+entry main() {
+    Console::println("x");
+}

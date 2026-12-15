@@ -1,0 +1,2 @@
+Error: Fungsi 'len' hanya untuk str, bukan int
+Location: @FILE@:4:26

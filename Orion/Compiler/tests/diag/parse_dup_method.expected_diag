@@ -1,0 +1,3 @@
+Error: Method 'f' sudah dideklarasikan di class 'Profil'
+Class: Profil
+Location: @FILE@:8:10

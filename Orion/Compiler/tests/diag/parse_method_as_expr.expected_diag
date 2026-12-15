@@ -1,0 +1,2 @@
+Error: Method 'intro' hanya dapat dipanggil sebagai statement (method baru mendukung void)
+Location: @FILE@:13:15

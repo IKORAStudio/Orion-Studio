@@ -1,0 +1,2 @@
+Error: Statement tidak dikenali setelah 'foo'
+Location: @FILE@:4:5
