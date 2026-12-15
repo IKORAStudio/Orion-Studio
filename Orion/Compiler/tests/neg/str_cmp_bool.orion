@@ -1,0 +1,8 @@
+module Main
+use Console::Orion
+entry main() {
+    let b = 1 == 1;
+    if (b == "a") {
+        Console::println("x");
+    }
+}
