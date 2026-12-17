@@ -1,6 +1,0 @@
-module Main
-use Console::Orion
-
-entry main() {
-	Console::println("Hello world");
-}
