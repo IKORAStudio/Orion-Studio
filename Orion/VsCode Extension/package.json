@@ -1,0 +1,82 @@
+{
+  "name": "orion-language-support",
+  "displayName": "Orion Language Support",
+  "description": "Syntax highlighting, indentation, and formatting for the Orion programming language.",
+  "version": "0.1.0",
+  "publisher": "orion-dev",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Formatters"
+  ],
+  "activationEvents": [
+    "onLanguage:orion"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "orion",
+        "aliases": [
+          "Orion",
+          "orion"
+        ],
+        "extensions": [
+          ".orion"
+        ],
+        "configuration": "./language-configuration.json",
+        "iconThemes": [
+            {
+                "id": "orion-icon-theme",
+                "label": "Orion Icon Theme",
+                "path": "./icons/orion-icon-theme.json"
+            }
+        ]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "orion",
+        "scopeName": "source.orion",
+        "path": "./syntaxes/orion.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "orion.formatDocument",
+        "title": "Orion: Format Document"
+      }
+    ],
+    "configuration": {
+      "title": "Orion",
+      "properties": {
+        "orion.format.indentSize": {
+          "type": "number",
+          "default": 4,
+          "minimum": 1,
+          "maximum": 8,
+          "description": "Number of spaces used for each Orion indentation level."
+        },
+        "orion.format.insertFinalNewline": {
+          "type": "boolean",
+          "default": true,
+          "description": "Add a final newline when formatting an Orion document."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  }
+}

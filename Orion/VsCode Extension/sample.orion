@@ -1,0 +1,20 @@
+module Main
+use Console::Orion
+use Console::String
+
+// Fungsi string
+func greet(name: str) -> str {
+return "Salve, " + name;
+};
+
+// Fungsi void
+func sapaSiswa(str nama) -> void {
+Console::println("Selamat siang, " + nama + "!");
+};
+
+entry main() {
+let msg = greet("Cosmos");
+if (true) -> {
+Console::println(msg);
+};
+}
