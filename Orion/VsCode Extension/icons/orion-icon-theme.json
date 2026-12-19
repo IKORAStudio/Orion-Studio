@@ -1,0 +1,11 @@
+
+{
+  "iconDefinitions": {
+    "_orion": {
+      "iconPath": "./orion_logo.png"
+    }
+  },
+  "fileExtensions": {
+    "orion": "_orion"
+  }
+}

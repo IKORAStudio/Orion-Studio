@@ -1,0 +1,100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Orion",
+  "scopeName": "source.orion",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#module-keywords" },
+    { "include": "#declarations" },
+    { "include": "#types" },
+    { "include": "#control-keywords" },
+    { "include": "#constants" },
+    { "include": "#console-api" },
+    { "include": "#class-api" },
+    { "include": "#function-declarations" },
+    { "include": "#operators" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.orion",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.orion",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.orion",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.orion",
+              "match": "\\\\."
+            }
+          ]
+        },
+        {
+          "name": "string.quoted.single.orion",
+          "begin": "'",
+          "end": "'",
+          "patterns": [
+            {
+              "name": "constant.character.escape.orion",
+              "match": "\\\\."
+            }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "name": "constant.numeric.orion",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    },
+    "module-keywords": {
+      "name": "keyword.control.module.orion",
+      "match": "\\b(module|use)\\b"
+    },
+    "declarations": {
+      "name": "keyword.declaration.orion",
+      "match": "\\b(entry|func|let|const|struct|class|ref|openClass|as)\\b"
+    },
+    "types": {
+      "name": "storage.type.orion",
+      "match": "\\b(int|float|str|char|void|bool)\\b"
+    },
+    "control-keywords": {
+      "name": "keyword.control.orion",
+      "match": "\\b(if|else|for|while|return|break|continue)\\b"
+    },
+    "constants": {
+      "name": "constant.language.boolean.orion",
+      "match": "\\b(true|false|null)\\b"
+    },
+    "console-api": {
+      "name": "support.function.console.orion",
+      "match": "\\bConsole::(Orion|String|println|cherr|read|string|vector)\\b"
+    },
+    "class-api": {
+      "name": "support.type.orion",
+      "match": "\\b[A-Z][A-Za-z0-9_]*(?=\\s*\\{)"
+    },
+    "function-declarations": {
+      "name": "entity.name.function.orion",
+      "match": "(?<=\\bfunc\\s)[A-Za-z_][A-Za-z0-9_]*|\\b[A-Za-z_][A-Za-z0-9_]*(?=\\s*\\()"
+    },
+    "operators": {
+      "name": "keyword.operator.orion",
+      "match": "->|==|!=|<=|>=|&&|\\|\\||=|\\+|-|\\*|/|%|<|>|!"
+    }
+  }
+}
