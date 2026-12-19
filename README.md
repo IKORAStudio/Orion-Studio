@@ -1,6 +1,8 @@
 
 # Orion Studio
 
+![Orion Preview](Assets/preview.png)
+
 **Orion** (*Ontological Rapid-Instruction Object-Network*) is a unique programming language project designed not to replace existing programming languages from scratch, but rather to serve as a piece of art.
 
 Its core purpose is to simplify rigid programming language structures by infusing them with philosophical nuances, while maintaining a programming approach similar to C.
